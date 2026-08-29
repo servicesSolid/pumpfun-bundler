@@ -1,4 +1,4 @@
-# 🚀 PREMIUM PUMP.FUN BUNDLER BOT
+# 🚀 PREMIUM PUMP.FUN BUNDLER BOT - 2026
 
 ## ⚠️ Important Notice
 
@@ -156,6 +156,3 @@ Whether you're launching a new token, managing an existing Pump.fun position or 
 
 ---
 
-> ⚠️ **Disclaimer**
->
-> This software is provided for educational and legitimate trading purposes. Users are responsible for complying with applicable laws, regulations and the terms of service of platforms they interact with.
