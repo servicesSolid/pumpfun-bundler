@@ -2,7 +2,7 @@
 
 ## ⚠️ Important Notice
 
-The `.js` source code provided in this repository is for demonstration and educational purposes only and will **not operate as a fully functional bundling system out of the box.**
+The `.ts` source code provided in this repository is for demonstration and educational purposes only and will **not operate as a fully functional bundling system out of the box.**
 
 To unlock the complete Pump.fun launch system, including multi-wallet bundling, automated buying/selling strategies, wallet management and advanced launch modes, purchasing the **Premium Full Version** is required. ❗
 
